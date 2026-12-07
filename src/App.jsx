@@ -1,5 +1,14 @@
+import { Routes, Route } from "react-router-dom";
+import Home from "./pages/Home.jsx";
+import Products from "./pages/Products.jsx";
 function App() {
-  return <h1>Hello World</h1>;
+  return (
+    <Routes>
+      <Route path="/" element={<Home />}/>
+      <Route path="/products" element ={<Products />}/>
+
+    </Routes>
+  )
 }
 
-export default App;
+export default App
