@@ -57,9 +57,9 @@ const products = [
 
   {
     id: 6,
-    name: "Iphone 17 pro max",
+    name: "Iphone 18 pro max",
     category: "Electronics",
-    price: 124000,
+    price: 254000,
     rating: 4.9,
     reviews: 2100,
     image: "/images/products/iphone.png",
@@ -67,9 +67,9 @@ const products = [
 
   {
     id: 7,
-    name: "Men's Casual Shirt",
+    name: "Ferrari Official Jersey",
     category: "Fashion",
-    price: 899,
+    price: 9999,
     rating: 4.3,
     reviews: 760,
     image: "/images/products/ferrari.png",
@@ -91,7 +91,7 @@ const products = [
 function Home() {
   return (
     <>
-      <Navbar />
+      {/* <Navbar /> */}
 
       {/* Hero Section */}
       <section className="hero-section">
