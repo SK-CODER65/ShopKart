@@ -6,6 +6,9 @@ import Login from "./pages/Login";
 import Register from "./pages/Register";
 import Navbar from "./components/Navbar";
 import Cart from "./pages/Cart";
+import About from "./pages/About";
+import Footer from "./components/Footer";
+import Contact from "./pages/Contact";
 
 function App() {
   const [userName, setUserName] = useState("");
@@ -103,7 +106,7 @@ function App() {
       <Navbar userName={userName} cart={cart} />
 
       <Routes>
-        <Route path="/" element={<Home userName={userName} />} />
+       <Route path="/" element={<Home userName={userName} dispatch={dispatch} />} />
 
         <Route
           path="/products"
@@ -124,7 +127,20 @@ function App() {
           path="/cart"
           element={<Cart cart={cart} dispatch={dispatch} />}
         />
+
+        <Route path="/about"
+         element={<About />}
+         />
+
+         <Route
+         path="/contact"
+         element={<Contact />}
+          />
       </Routes>
+
+      <Footer/>
+
+      
     </>
   );
 }
